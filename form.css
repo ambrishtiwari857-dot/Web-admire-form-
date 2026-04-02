@@ -1,0 +1,79 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:
+    radial-gradient(circle at top left, rgba(0,255,200,.1), transparent),
+    linear-gradient(135deg,#07111f,#0b1730,#10214a);
+  color:#fff;
+}
+
+.container{
+  width:100%;
+  max-width:400px;
+  padding:20px;
+}
+
+.card{
+  background:rgba(255,255,255,.05);
+  border-radius:25px;
+  padding:25px;
+  text-align:center;
+  box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+.badge{
+  display:inline-block;
+  padding:8px 14px;
+  border-radius:20px;
+  background:linear-gradient(135deg,#ffd166,#ff6b81);
+  color:#000;
+  font-weight:bold;
+  margin-bottom:10px;
+}
+
+h1{
+  margin-bottom:10px;
+}
+
+p{
+  color:#ccc;
+  margin-bottom:20px;
+}
+
+input{
+  width:100%;
+  padding:12px;
+  margin-bottom:12px;
+  border:none;
+  border-radius:10px;
+  outline:none;
+}
+
+button{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  background:#00d27a;
+  color:#000;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.success{
+  background:linear-gradient(135deg,#00d27a,#5c7cff);
+}
+
+.success-icon{
+  font-size:50px;
+  margin-bottom:10px;
+}
